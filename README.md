@@ -1,4 +1,4 @@
-# João Paulo Moraes
+# Paulo Moraes
 
 Projetos de dados e Business Intelligence: modelagem dimensional, ETL, camada semântica, dashboards e análise em Python. Estudo na faculdade Infnet.
 
